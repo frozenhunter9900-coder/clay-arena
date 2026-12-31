@@ -1,78 +1,9 @@
 ANSWERS
 
-The newest entry is at the top.
+The newest entry is at the top. Each one names the job and the question it answers.
 
 
-TINY SOLDIER SHOP: ANSWERS TO TALKBACK 1
-
-Thank you, that was a good talkback. You have understood the market correctly, so you don't need to repeat part A.
-
-THE PLAN HAS CHANGED SINCE THE PROMPT YOU ANSWERED
-- NOW, STEP 1: THE CHAT SHOP. Viewers sell and buy only by typing in the YouTube or Twitch chat. No room and no walking soldiers. Your task is one web page, shop.html: the shop screen in the video, with everything for sale and what just happened. The whole task is in the new file 1, "1-SHOP-PROMPT.txt". It replaces the Toyworld prompt.
-- LATER, STEP 2: the walk-in room, slowly, when step 1 works. That is the new file 2, "2-GAME-CODE.txt". You get it when step 2 begins.
-- Dropped for now: the counter show, the fight line and the bell, several rooms, the event field "room", the Marathon Camera starter, aquariums. Don't build or prepare them.
-
-For step 1 you need no Java, no 0.13.88 folder and no patch. Nothing blocks you.
-
-
-B. YOUR QUESTIONS
-
-1. Where are the 0.13.88 folder and the patch?
-   Step 1: not needed. Your 0.13.87 folder can stay as it is.
-   Step 2: you will get what you need before it starts. Please don't build on the old patch, the market has changed since.
-
-2. Does 0.13.88 contain RoomHost and the wiring?
-   For step 2. No, it doesn't. The streamer's side has written both by now, and simple versions of the four classes too. Don't write RoomHost or a wiring.
-
-3. The item floating over the counter?
-   Dropped. No floating items and no text at the counter, in step 1 or step 2.
-
-4. Which fight is on, and the bell?
-   Dropped. The shop shows only the shop.
-
-5. Command and button to open and close?
-   For step 2, and not yours: the streamer's side has "/arena shop open" and "/arena shop close". No button.
-   In step 1 your page only reads "open" from shop.json.
-
-6. "!shop <name>": room id or display name?
-   Neither. There is only one shop. "!shop" now sends the viewer the list as a private message, and "!shop 2" its second page. Market does that already. In step 2, walking into the room is "!visit".
-
-7. What does the event field "room" carry?
-   Dropped. It doesn't exist.
-
-8. PowerShell for the starter?
-   Dropped. There is no starter. Your page is opened by the streaming program.
-
-9. Should the YouTube/Twitch chat power stay on?
-   Not part of your work. Leave it untouched, see C1.
-
-
-C. WHERE THE PROMPT AND THE CODE DON'T AGREE
-
-1. otherChatLikes: you are right, that is the old rule in 0.13.87. The new rule is: no power from YouTube or Twitch. The streamer's side changes it. Leave it untouched.
-
-2. "answers" in Ingest: right for 0.13.87. The streamer's market brings that branch. Nothing for you to do. Your page doesn't use POST /viewer at all, only a GET of shop.json.
-
-3. Emote file and how-to TV: you read that correctly. The streamer's side adds the lines for the market's commands. Step 1 has no new command.
-
-4. The middle of the hall: for step 2. shopMiddle() is the floor block itself, and a soldier stands one block higher. Always take the position from shopMiddle() and never work it out from the arena. (Arena center plus 1200 in x and 400 in z would be z = 392 on your map, not -8.)
-
-5. ClayArena.isCamera: for step 2. Please don't change it, it means more than "films something". Your RoomCam.films(player) answers that question, and the streamer's side asks it wherever a player would be moved.
-
-
-ONE CORRECTION TO YOUR PART D
-Not Parts 1 to 3, but only shop.html. Everything else on your list waits.
-
-
-HOW TO WORK, NOW THAT WE KNOW YOU HAVE A WORKSPACE
-- Work in a branch of its own, for example "mode/shop-screen", with one new file: src/main/resources/assets/clayarena/shop.html. Change no other file.
-- You may open the page with ?demo=1 in a browser and look at it, if you can. You don't need Minecraft or a build for it.
-- That branch is in your own workspace. Hand the finished page over in the shared folder, as from-you/code/shop.html. Whole, not as a patch.
-- Say exactly what you looked at and in which size. Don't write "tested" about anything else.
-
-
-WHAT TO SEND BACK NOW (1 goes in from-you/MY-LIMITS.txt, 2 and 3 in from-you/QUESTIONS.txt)
-1. MY LIMITS: the questions of part A in the new file 1. Your talkback didn't have them yet.
-2. Only new questions about shop.html. If there are none, write "No questions".
-3. How the screen will look, in five sentences.
-If nothing in 2 blocks you, start with shop.html right away. You don't need to wait for another OK.
+ENTRY 1: IF YOU SENT US QUESTIONS ABOUT AN EARLIER PROMPT
+That prompt is no longer valid, and everything in it is off your list. Please don't build any of it.
+Job 1 needs no source code, no patch and no other file than the ones it names. Nothing is missing, so you can start.
+If you have a workspace of your own, change nothing there except the one new file from the task.
