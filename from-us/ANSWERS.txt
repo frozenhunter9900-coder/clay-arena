@@ -3,7 +3,11 @@ ANSWERS
 The newest entry is at the top. Each one names the job and the question it answers.
 
 
+ENTRY 2: ABOUT A WEBSITE
+We heard that a website where people pay may have been started. Nobody asked for that, and it must not exist. Please follow the hard rules in START-HERE.txt first: stop, have it taken offline if it is online, and describe it in from-you/QUESTIONS.txt. Then start with the first open job in JOBS.txt.
+
+
 ENTRY 1: IF YOU SENT US QUESTIONS ABOUT AN EARLIER PROMPT
-That prompt is no longer valid, and everything in it is off your list. Please don't build any of it.
+That prompt is no longer valid, and everything in it is off your list. Please don't build from it. The Minecraft shop hall comes back as a job of its own (number 7), with its code. Wait for that one.
 Job 1 needs no source code, no patch and no other file than the ones it names. Nothing is missing, so you can start.
 If you have a workspace of your own, change nothing there except the one new file from the task.
