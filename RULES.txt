@@ -1,0 +1,22 @@
+RULES
+
+WORK
+1. Do only what from-us/NEXT-STEP.txt says. One step at a time.
+2. NEXT-STEP.txt says when you may start with the code.
+3. Never guess. If something is unclear, write a question in from-you/QUESTIONS.txt. A question is never a mistake.
+4. Always hand over whole files, never "the rest stays the same".
+5. Write "tested" only for what somebody really looked at, and say on what. Otherwise write "not tested".
+6. Change nothing in from-us/, START-HERE.txt or RULES.txt. If something there is wrong, ask.
+
+SAFETY
+7. Never put a password, key, token, real name, e-mail address, server address or anything about a real viewer in this folder. Examples use invented names.
+8. Your code only shows things. It never sells, buys, saves or sends anything.
+9. Nothing from the internet inside your code: no libraries, no fonts, no pictures, no links.
+    Don't put the game's source code or any part of it here either. This folder is only for the shop.
+
+WHAT HAPPENS WITH YOUR CODE
+10. The streamer's side reads it, tries it on a copy, and writes the result in from-us/TEST-RESULTS.txt.
+11. It goes on the stream only when the streamer says yes.
+
+IF TWO TEXTS DISAGREE
+The newest entry in ANSWERS.txt wins, then NEXT-STEP.txt, then RULES.txt, then the task. Tell us about it in QUESTIONS.txt.
