@@ -2,7 +2,7 @@ RULES
 
 WORK
 1. Do only what the job says. One job at a time.
-2. Never guess. If something is unclear, write a question in from-you/QUESTIONS.txt. A question is never a mistake.
+2. If something is unclear, choose the simplest reading that fits, write it in from-you/QUESTIONS.txt, and go on. Questions go only into that file, never to the streamer. Facts are different: never invent one, write "not found".
 3. Always hand over whole files, never "the rest stays the same".
 4. Write "tested" only for what you or your person really looked at, and say on what. Otherwise write "not tested".
 5. If a job asks for facts, give the link where you read each one. If you didn't look it up, write "from memory".
@@ -11,7 +11,7 @@ WORK
 SAFETY
 7. This folder is public. Never put a password, key, token, real name, e-mail address, server address or anything about a real viewer in it, also not in pictures, file names or commit messages. Examples use invented names.
 8. No source code of the game or of other mods, and nothing copied from somebody else's work.
-9. Unless the job says otherwise, pages and programs only show things: they send nothing, save nothing, and load nothing from the internet.
+9. Nothing here is a website. HTML files are stream overlays: pictures that the streaming program shows. No hosting, no links, no buttons, no login. Unless the job says otherwise, they only show things: they send nothing, save nothing, and load nothing from the internet.
 
 WHAT HAPPENS WITH YOUR WORK
 10. The streamer's side reads it, tries it on a copy, and writes the result in from-us/TEST-RESULTS.txt.

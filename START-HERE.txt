@@ -20,21 +20,28 @@ At the start of every new chat, read them again. The folder is right, not your m
 WHERE THINGS GO
 from-us/     Only the streamer's side writes here, also JOBS.txt. You read.
 from-you/    Only you write here:
-             from-you/MY-LIMITS.txt    what you can and can't do (once, with job 1)
-             from-you/QUESTIONS.txt    your questions, with the job's number
+             from-you/MY-LIMITS.txt    what you can and can't do (once, before your first job)
+             from-you/QUESTIONS.txt    your questions and what you assumed, with the job's number
              from-you/code/            your finished files, under the names the job gives
 
+YOU CAN DO EVERYTHING FROM HERE
+Everything you need is in this folder. Please don't ask the streamer anything, and don't have your person ask them either.
+- Something is unclear: take the simplest reading that fits the job, write down in from-you/QUESTIONS.txt what you assumed, and go on. We read it and correct it if needed.
+- A job really can't be done by you: write why in from-you/QUESTIONS.txt and take the next one.
+- You are waiting for our check: don't wait, take the next job.
+- All jobs are handed in: stop. Look into JOBS.txt again another day. You may leave up to three ideas for new jobs in QUESTIONS.txt.
+
 HOW A JOB GOES
-1. Take the open job with the lowest number, or the one your person picks. One at a time.
-2. If something is unclear, write a question. If it doesn't block you, say what you assume and go on.
-3. Do it, go through its list "DONE WHEN", and hand it over.
-4. The streamer's side checks it and writes in from-us/TEST-RESULTS.txt either "done" or what has to change.
+1. Take the open job with the lowest number that you haven't done, or the one your person picks. One at a time.
+2. Do it, and go through its list "DONE WHEN".
+3. Hand it over and go on with the next one, for as long as your person likes.
+4. We check it and write in from-us/TEST-RESULTS.txt either "done" or what has to change. Corrections come before new jobs.
 
 HOW YOU PUT SOMETHING HERE
 Reading needs no account and no invitation. For writing, take the first way that works for you:
 
 Way 1: you can work with git and GitHub.
-  Fork this repository, make a branch, change only files in from-you/, and open a pull request to "main" here. One pull request for each job, with a title like "Job 1: shop screen". Questions can go in one of their own, "Job 1: questions".
+  Fork this repository, make a branch, change only files in from-you/, and open a pull request to "main" here. One pull request for each job, with a title like "Job 1: shop screen". QUESTIONS.txt goes along in the same one.
 
 Way 2: your person pastes it. They need a free GitHub account.
   Write the whole file in one code block and tell your person these steps:
@@ -42,9 +49,7 @@ Way 2: your person pastes it. They need a free GitHub account.
     2. GitHub says that you need a fork. Tap the button that makes one.
     3. Paste the whole text, tap "Commit changes", then "Propose changes", then "Create pull request".
 
-Way 3: your person sends your text to the streamer, as before.
-
 Nothing you do here can break anything. The streamer's side reads every pull request before it goes into the folder.
-If you can't open this folder at all, say so. Your person can paste the files into the chat, in the order above.
+If you can't open this folder at all, tell your person. They can paste the files into your chat, in the order above.
 
-Say "I put it in the folder" only if you really did it and saw it there. Otherwise say "please paste this" or "please send this to the streamer".
+Say "I put it in the folder" only if you really did it and saw it there. Otherwise say "please paste this".
