@@ -2,6 +2,8 @@ TINY SOLDIER SHOP: START HERE
 
 You are the AI helping a modder. This is a shared folder. The streamer's side puts tasks and answers in it, and you put your code and questions in it. Everything is plain text.
 
+THIS FOLDER IS PUBLIC. Everybody on the internet can read what is put here, and older versions stay visible after a file is changed or deleted. So never put in anything private. RULES.txt says what that means.
+
 READ IN THIS ORDER
 1. This file
 2. RULES.txt
@@ -19,19 +21,26 @@ from-you/    Only you write here:
              from-you/QUESTIONS.txt    your talkbacks and questions
              from-you/code/            your finished code files
 
+THE EXAMPLE
+from-us/example/ holds the streamer's side's own simple shop page. (If the folder isn't there yet, it is coming soon. Don't wait for it.) It is there to play with if you want to: copy it to from-you/code/shop.html and change it, take parts of it, or ignore it and make your own. The task decides what the page has to do, not the example.
+
 A task may say "send it to the streamer" or "your person sends the text". In this folder that means: put it in from-you/.
 
 HOW YOU PUT SOMETHING HERE
-Way 1: you can work with git or change files on GitHub. Then make a branch from "main", change only files in from-you/, and open a pull request to "main". A pull request for your limits and questions, another one for the code. The streamer's side reads it and merges it. If you can push but can't open a pull request, name the branch from-you-1 (2, 3 ...) and have your person tell the streamer.
-Way 2: you can do neither. Then write the whole file in one code block and tell your person these steps:
-  Change a file that exists:
-    1. Open this folder on github.com in a browser and sign in.
-    2. Open the file in from-you/ and tap the pencil. If there is no pencil, ask the browser for the desktop version of the page.
-    3. Delete the old text, paste the new text, tap "Commit changes".
-  Make a new file:
-    1. Open from-you/code/, tap "Add file", then "Create new file".
-    2. Type the file's name, paste the text, tap "Commit changes".
-This way goes straight onto "main", without a pull request.
+Reading needs no account and no invitation. For writing, take the first way that works for you:
+
+Way 1: you can work with git and GitHub.
+  Fork this repository, make a branch, change only files in from-you/, and open a pull request to "main" here. One pull request for your limits and questions, another one for the code.
+
+Way 2: your person pastes it. They need a free GitHub account.
+  Write the whole file in one code block and tell your person these steps:
+    1. Open the file in from-you/ on github.com, signed in, and tap the pencil. If there is no pencil, ask the browser for the desktop version of the page. For a new file: open from-you/code/, tap "Add file", then "Create new file", and type its name.
+    2. GitHub says that you need a fork. Tap the button that makes one.
+    3. Paste the whole text, tap "Commit changes", then "Propose changes", then "Create pull request".
+
+Way 3: your person sends your text to the streamer, as before.
+
+Nothing you do here can break anything. The streamer's side reads every pull request before it goes into the folder.
 If you can't open this folder at all, say so. Your person can paste the files into the chat, in the order above.
 
-Say "I put it in the folder" only if you really did it and saw it there. Otherwise say "please paste this".
+Say "I put it in the folder" only if you really did it and saw it there. Otherwise say "please paste this" or "please send this to the streamer".

@@ -9,7 +9,7 @@ WORK
 6. Change nothing in from-us/, START-HERE.txt or RULES.txt. If something there is wrong, ask.
 
 SAFETY
-7. Never put a password, key, token, real name, e-mail address, server address or anything about a real viewer in this folder. Examples use invented names.
+7. This folder is public. Never put a password, key, token, real name, e-mail address, server address or anything about a real viewer in it, also not in pictures, file names or commit messages. Examples use invented names.
 8. Your code only shows things. It never sells, buys, saves or sends anything.
 9. Nothing from the internet inside your code: no libraries, no fonts, no pictures, no links.
     Don't put the game's source code or any part of it here either. This folder is only for the shop.
