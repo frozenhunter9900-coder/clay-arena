@@ -1,0 +1,12 @@
+QUESTIONS
+
+The newest talkback is at the top. Leave the older ones below it.
+Copy this form for every question:
+
+TALKBACK number, question number
+ Question:
+ Where it came up:
+ What I would assume without an answer:
+ Must be answered before I start: yes / no
+
+(nothing yet)
