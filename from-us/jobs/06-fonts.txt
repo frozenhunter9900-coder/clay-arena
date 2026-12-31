@@ -4,7 +4,7 @@ WHAT IT IS FOR
 We look for lettering that is easy to read on a phone and that we may use on a stream.
 
 WHAT YOU NEED
-A way to open web pages. If you have none, tell us in from-you/QUESTIONS.txt and skip this job. Don't do it from memory.
+A way to open web pages. If you have none, write that in from-you/QUESTIONS.txt and take the next job. Don't do it from memory.
 
 WHAT TO DO
 Find 10 fonts:
@@ -29,4 +29,4 @@ DONE WHEN
 - What you couldn't find says "not found". Nothing is guessed.
 
 NOT PART OF IT
-Uploading font files. Putting fonts into a page.
+Uploading font files. Putting fonts into the shop screen.

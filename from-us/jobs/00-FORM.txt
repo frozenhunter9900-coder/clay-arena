@@ -8,4 +8,4 @@ WHAT YOU HAND OVER  the exact file names
 DONE WHEN           a short list that can be checked with yes or no
 NOT PART OF IT      what to leave alone
 
-If a job doesn't fit in one answer of yours, say so. Then we cut it into smaller ones.
+If a job doesn't fit in one answer of yours, cut it into parts yourself and hand over the finished file.

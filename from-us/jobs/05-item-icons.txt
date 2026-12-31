@@ -12,8 +12,8 @@ Draw 12 icons as SVG, in one common style: simple, rounded, like clay toys, with
 Draw them yourself from simple shapes. Don't copy or trace pictures from Minecraft or anybody else.
 
 WHAT YOU HAND OVER
-from-you/code/icons.html    one page that shows all 12, each with its name, at 32 and at 128 pixels, on a dark and on a light background.
-                            Each icon stands in it once as <symbol id="icon-helmet" viewBox="0 0 64 64">, and the page shows it with <use>.
+from-you/code/icons.html    one sheet that shows all 12, only for looking at them, each with its name, at 32 and at 128 pixels, on a dark and on a light background.
+                            Each icon stands in it once as <symbol id="icon-helmet" viewBox="0 0 64 64">, and the sheet shows it with <use>.
 
 DONE WHEN
 - All 12 are there, with the ids icon-helmet, icon-chestplate and so on.

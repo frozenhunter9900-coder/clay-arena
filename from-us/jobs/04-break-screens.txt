@@ -1,13 +1,13 @@
 JOB 4: BREAK SCREENS
 
 WHAT IT IS FOR
-Full pictures for the stream when nothing is going on: before the start, during a break, and at the end.
+Stream overlays, not a website: full pictures that the streaming program shows when nothing is going on: before the start, during a break, and at the end.
 
 WHAT YOU NEED
 from-us/example/shop.html   for the look: orange, purple and dark blue, like a small toy shop
 
 WHAT TO DO
-Make one web page with three screens:
+Make one HTML file with three pictures:
   break.html?screen=start   "Starting soon"
   break.html?screen=back    "Back in a moment"
   break.html?screen=end     "Thanks for watching"

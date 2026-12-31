@@ -1,28 +1,37 @@
 JOB 1: SHOP SCREEN
 
+!!! THIS IS NOT A WEBSITE !!!
+The shop screen is a picture inside the live stream. The streaming program shows it as an overlay, like a scoreboard.
+- Nobody visits it. It has no link, no hosting, no domain, no login, no account, no button, no cart and no checkout.
+- Viewers buy and sell in Discord, with the streamer's bot. The screen only shows what is for sale and what was just traded.
+- HTML is only how the picture is drawn.
+If you have started a website or an online shop, stop and keep only the part that draws the picture.
+
 WHAT IT IS FOR
-Viewers sell and buy their soldiers' gear by typing in the live chat. This web page is the picture in the video that shows what is for sale and what just happened.
+Viewers sell and buy their soldiers' gear in Discord. The shop screen is the picture in the stream that shows what is for sale and what just happened.
 
 WHAT YOU NEED
-from-us/tasks/1-SHOP-PROMPT.txt   the whole task. It replaces every earlier prompt about Toyworld, rooms or a shop.
-from-us/ANSWERS.txt               answers to your first talkback
+from-us/tasks/1-SHOP-PROMPT.txt   the whole task. It replaces every earlier prompt.
+from-us/ANSWERS.txt               answers to questions
 from-us/example/                  our own simple version, to play with. Change it, take parts of it, or ignore it.
 
 WHAT TO DO
-1. Put MY LIMITS (part A of the task) in from-you/MY-LIMITS.txt.
-2. Put new questions about the page, or "No questions", in from-you/QUESTIONS.txt. Below them, in five sentences, how the screen will look.
-3. If no question blocks you, start with the page right away. You don't need another OK.
+1. Answer the questions in from-you/MY-LIMITS.txt.
+2. Write the shop screen. You don't need an OK before you start.
+3. If something was unclear, write what you assumed in from-you/QUESTIONS.txt.
 
 WHAT YOU HAND OVER
-from-you/code/shop.html    the whole page
+from-you/code/shop.html    the whole shop screen, one file
 from-you/code/NOTES.txt    what you left out and what you weren't sure about
 
 DONE WHEN
 - shop.html?demo=1 shows the list, the two packs, the news and the word DEMO.
 - The name <img src=x onerror=...> shows up as plain text.
-- It fits 1920 x 1080 and 1080 x 1920, and ?view=panel fits 480 x 900.
+- It fits 1920 x 1080 and 1080 x 1920.
 - Shop closed, empty list and "no answer for 10 seconds" each show their sentence.
+- It says "Trade in our Discord", gives no other instructions, and doesn't show the numbers "no".
 - It loads nothing except shop.json.
 
 NOT PART OF IT
-Reading the chat, selling, buying, prices, saving, Discord, a server, Java, the walk-in room.
+A website, a web shop, a server, hosting, links, buttons, a login.
+Selling, buying, prices, saving, a Discord bot, Java.
