@@ -8,6 +8,6 @@ We heard that a website where people pay may have been started. Nobody asked for
 
 
 ENTRY 1: IF YOU SENT US QUESTIONS ABOUT AN EARLIER PROMPT
-That prompt is no longer valid, and everything in it is off your list. Please don't build from it. The Minecraft shop hall comes back as a job of its own (number 7), with its code. Wait for that one.
-Job 1 needs no source code, no patch and no other file than the ones it names. Nothing is missing, so you can start.
-If you have a workspace of your own, change nothing there except the one new file from the task.
+That prompt is no longer valid, and everything in it is off your list. Please don't build from it. The Minecraft shop hall is now a job of its own, number 7, with its code in from-us/minecraft-shop/. It is open. Start with it.
+For it you need the 0.13.87 source that you already have. You need no 0.13.88 folder and no patch, so nothing is missing.
+That source is not public: never put any of it into this folder.
