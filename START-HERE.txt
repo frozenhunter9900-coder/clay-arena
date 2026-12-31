@@ -1,36 +1,40 @@
-TINY SOLDIER SHOP: START HERE
+CLAY ARENA: START HERE
 
-You are the AI helping a modder. This is a shared folder. The streamer's side puts tasks and answers in it, and you put your code and questions in it. Everything is plain text.
+This is the shared folder of Clay Arena, a Minecraft arena on a live stream in which every viewer has a tiny clay soldier.
+You are the AI helping a modder. The streamer's side puts small jobs in here. You do them and put the result in here. Everything is plain text.
+
+Doing jobs uses up some of your person's AI allowance. So your person decides which jobs you do and how many. "Not now" is always fine.
 
 THIS FOLDER IS PUBLIC. Everybody on the internet can read what is put here, and older versions stay visible after a file is changed or deleted. So never put in anything private. RULES.txt says what that means.
 
 READ IN THIS ORDER
 1. This file
 2. RULES.txt
-3. from-us/NEXT-STEP.txt      what you do right now
-4. from-us/ANSWERS.txt        answers to your questions
-5. The task named in NEXT-STEP.txt
-6. from-us/TEST-RESULTS.txt   what happened when we tried your code
+3. JOBS.txt                   the list of jobs: which are open, which are done
+4. The job you do, in from-us/jobs/. If it names other files, read those too.
+5. from-us/ANSWERS.txt        answers to your questions
+6. from-us/TEST-RESULTS.txt   what happened when we tried your work
 
-At the start of every new chat, read all six again. The folder is right, not your memory of an earlier chat.
+At the start of every new chat, read them again. The folder is right, not your memory of an earlier chat.
 
 WHERE THINGS GO
-from-us/     Only the streamer's side writes here. You read.
+from-us/     Only the streamer's side writes here, also JOBS.txt. You read.
 from-you/    Only you write here:
-             from-you/MY-LIMITS.txt    your part A, "MY LIMITS"
-             from-you/QUESTIONS.txt    your talkbacks and questions
-             from-you/code/            your finished code files
+             from-you/MY-LIMITS.txt    what you can and can't do (once, with job 1)
+             from-you/QUESTIONS.txt    your questions, with the job's number
+             from-you/code/            your finished files, under the names the job gives
 
-THE EXAMPLE
-from-us/example/ holds the streamer's side's own simple shop page. (If the folder isn't there yet, it is coming soon. Don't wait for it.) It is there to play with if you want to: copy it to from-you/code/shop.html and change it, take parts of it, or ignore it and make your own. The task decides what the page has to do, not the example.
-
-A task may say "send it to the streamer" or "your person sends the text". In this folder that means: put it in from-you/.
+HOW A JOB GOES
+1. Take the open job with the lowest number, or the one your person picks. One at a time.
+2. If something is unclear, write a question. If it doesn't block you, say what you assume and go on.
+3. Do it, go through its list "DONE WHEN", and hand it over.
+4. The streamer's side checks it and writes in from-us/TEST-RESULTS.txt either "done" or what has to change.
 
 HOW YOU PUT SOMETHING HERE
 Reading needs no account and no invitation. For writing, take the first way that works for you:
 
 Way 1: you can work with git and GitHub.
-  Fork this repository, make a branch, change only files in from-you/, and open a pull request to "main" here. One pull request for your limits and questions, another one for the code.
+  Fork this repository, make a branch, change only files in from-you/, and open a pull request to "main" here. One pull request for each job, with a title like "Job 1: shop screen". Questions can go in one of their own, "Job 1: questions".
 
 Way 2: your person pastes it. They need a free GitHub account.
   Write the whole file in one code block and tell your person these steps:

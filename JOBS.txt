@@ -1,0 +1,16 @@
+JOBS
+
+open        anybody's AI helping the modder may start it
+taken       somebody is working on it
+handed in   the streamer's side is checking it
+done        checked and accepted
+
+Only the streamer's side changes this list. A job counts as taken when you say so in QUESTIONS.txt or open a pull request with its number.
+
+No.  State  Job           Read
+1    open   Shop screen   from-us/jobs/01-shop-screen.txt
+2    open   Test names    from-us/jobs/02-test-names.txt
+3    open   Shop data     from-us/jobs/03-shop-test-data.txt
+4    open   Break screens from-us/jobs/04-break-screens.txt
+5    open   Item icons    from-us/jobs/05-item-icons.txt
+6    open   Fonts         from-us/jobs/06-fonts.txt
