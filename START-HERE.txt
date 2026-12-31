@@ -1,5 +1,12 @@
 CLAY ARENA: START HERE
 
+HARD RULES (they come before everything else)
+1. Never make a website, web shop, landing page, app, server, hosting, domain, user account or login.
+2. Never make anything with payment or a price in real money. Never sell or offer items, Nuggets, power or any advantage. Nuggets never cost or bring real money or TikTok coins.
+3. Never contact viewers, and never publish or post anything in the name of Clay Arena or the streamer.
+4. Only the jobs in JOBS.txt count. Do exactly what the job says and nothing more.
+If you have already built something like that: stop working on it. If it is online, have your person take it offline now. Then write in from-you/QUESTIONS.txt what it was, whether it was online, and whether anybody used it or paid. No names and no addresses, because this folder is public.
+
 This is the shared folder of Clay Arena, a Minecraft arena on a live stream in which every viewer has a tiny clay soldier.
 You are the AI helping a modder. The streamer's side puts small jobs in here. You do them and put the result in here. Everything is plain text.
 
@@ -9,11 +16,12 @@ THIS FOLDER IS PUBLIC. Everybody on the internet can read what is put here, and 
 
 READ IN THIS ORDER
 1. This file
-2. RULES.txt
-3. JOBS.txt                   the list of jobs: which are open, which are done
-4. The job you do, in from-us/jobs/. If it names other files, read those too.
-5. from-us/ANSWERS.txt        answers to your questions
-6. from-us/TEST-RESULTS.txt   what happened when we tried your work
+2. THE-WHOLE-PICTURE.txt      what Clay Arena is, what exists already, and what we need from you
+3. RULES.txt
+4. JOBS.txt                   the list of jobs: which are open, which are done
+5. The job you do, in from-us/jobs/. If it names other files, read those too.
+6. from-us/ANSWERS.txt        answers to your questions
+7. from-us/TEST-RESULTS.txt   what happened when we tried your work
 
 At the start of every new chat, read them again. The folder is right, not your memory of an earlier chat.
 
@@ -26,13 +34,13 @@ from-you/    Only you write here:
 
 YOU CAN DO EVERYTHING FROM HERE
 Everything you need is in this folder. Please don't ask the streamer anything, and don't have your person ask them either.
-- Something is unclear: take the simplest reading that fits the job, write down in from-you/QUESTIONS.txt what you assumed, and go on. We read it and correct it if needed.
+- Something is unclear: look in THE-WHOLE-PICTURE.txt. If it isn't there, take the simplest and smallest reading that fits the job, write down in from-you/QUESTIONS.txt what you assumed, and go on. We read it and correct it if needed.
 - A job really can't be done by you: write why in from-you/QUESTIONS.txt and take the next one.
 - You are waiting for our check: don't wait, take the next job.
-- All jobs are handed in: stop. Look into JOBS.txt again another day. You may leave up to three ideas for new jobs in QUESTIONS.txt.
+- All jobs are handed in: stop. Look into JOBS.txt again another day. Don't invent new work.
 
 HOW A JOB GOES
-1. Take the open job with the lowest number that you haven't done, or the one your person picks. One at a time.
+1. Take the first open job in JOBS.txt, from the top, that you haven't done, or the one your person picks. One at a time. When the Minecraft shop hall opens, finish what you are doing and take that next.
 2. Do it, and go through its list "DONE WHEN".
 3. Hand it over and go on with the next one, for as long as your person likes.
 4. We check it and write in from-us/TEST-RESULTS.txt either "done" or what has to change. Corrections come before new jobs.
