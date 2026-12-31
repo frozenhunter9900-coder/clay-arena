@@ -1,7 +1,7 @@
 RULES
 
 HARD RULES (they come before everything else)
-1. Never make a website, web shop, landing page, app, server, hosting, domain, user account or login.
+1. Never make a website, web shop, landing page, app, web server, hosting, domain, user account or login. (A Minecraft test server on your own computer, only for you, is fine.)
 2. Never make anything with payment or a price in real money. Never sell or offer items, Nuggets, power or any advantage. Nuggets never cost or bring real money or TikTok coins.
 3. Never contact viewers, and never publish or post anything in the name of Clay Arena or the streamer.
 4. Only the jobs in JOBS.txt count. Do exactly what the job says and nothing more.

@@ -1,0 +1,15 @@
+GET THE MOD PACK FIRST (before job 7)
+
+The complete pack, with all mods, is here for a short time only:
+https://github.com/frozenhunter9900-coder/clay-arena/releases/tag/pack
+Files: the pack in three parts (ClayArenaModder.mrpack.part1, .part2, .part3) and the install guide. MODS.txt lists what is in it.
+
+1. Download all four files now and keep them outside this repository. Never commit them, upload them or pass them on.
+2. Join the three parts, in this order, into one file named ClayArenaModder.mrpack. In the folder with the parts:
+     Windows (Command Prompt):  copy /b ClayArenaModder.mrpack.part1+ClayArenaModder.mrpack.part2+ClayArenaModder.mrpack.part3 ClayArenaModder.mrpack
+     Mac or Linux:              cat ClayArenaModder.mrpack.part1 ClayArenaModder.mrpack.part2 ClayArenaModder.mrpack.part3 > ClayArenaModder.mrpack
+3. Work out the size in bytes and the SHA-256 of the joined ClayArenaModder.mrpack.
+4. CONFIRM: open a pull request named "Pack received" that adds from-you/PACK-RECEIVED.txt with that size, that SHA-256, and one line saying whether the file opens as a zip.
+
+Once your numbers match ours, we delete the download. If the page is already gone and you don't have the pack, say so in the same file.
+Don't wait for us: go on with job 7 right after confirming.
