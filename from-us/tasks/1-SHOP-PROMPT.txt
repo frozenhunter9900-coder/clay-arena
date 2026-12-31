@@ -1,5 +1,7 @@
 JOB 1: THE WHOLE TASK
 
+LATER: don't start this now. The Minecraft shop hall (job 7) comes first.
+
 ONLY THIS, NOTHING ELSE: one overlay file that shows the list from shop.json.
 
 !!! THIS IS NOT A WEBSITE !!!
@@ -20,7 +22,7 @@ HOW WE WORK
 - The streamer's side puts it into the game, tests it on a copy, and sends you what went wrong as text. You answer with the corrected file, whole.
 - This file is all you need.
 
-You can start right away.
+You can start as soon as JOBS.txt says "open" for job 1.
 
 
 === THE GAME, FOR SOMEBODY WHO HAS NEVER SEEN IT ===
