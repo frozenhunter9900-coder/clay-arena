@@ -1,0 +1,27 @@
+JOB 14: REVIEW FOR RUNNING FOR WEEKS
+
+LATER: don't start this now. It begins when the public edition of the source is in this folder. JOBS.txt says when.
+
+ONLY THIS, NOTHING ELSE: read the source and report what gets worse the longer the server runs. You change nothing. The hard rules in START-HERE.txt apply.
+
+THE WISH
+The arena is to run for weeks without a restart.
+
+WHAT TO LOOK FOR
+- Lists and maps that only grow
+- Bodies, displays, bossbars or loaded chunks that stay behind
+- Work in every tick that grows with the number of viewers
+- Files that are read or written on the server thread
+- Things planned for later that still run after their viewer or match is gone
+- Data used by two threads at once
+
+WHAT YOU HAND OVER
+from-you/review/REPORT.txt, for each finding: file and line in the public edition, what happens, after about how long it would be noticed, how you know it (tried, worked out, or only a suspicion), and the smallest repair in words.
+
+DONE WHEN
+- Every finding names its place, and the way it can happen step by step.
+- What you tried, you tried in the test server with invented viewers, with numbers before and after.
+- Suspicions stand in a list of their own at the end.
+
+NOT PART OF IT
+Style, names, tidying up, new features, patches.

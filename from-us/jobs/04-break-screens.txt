@@ -1,5 +1,7 @@
 JOB 4: BREAK SCREENS
 
+LATER: don't start this now. The Minecraft shop hall (job 7) comes first. JOBS.txt says when this one opens.
+
 ONLY THIS, NOTHING ELSE: one overlay file with three pictures. No website. The hard rules in START-HERE.txt apply.
 
 WHAT IT IS FOR

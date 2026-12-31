@@ -2,11 +2,16 @@ THE FORM OF EVERY JOB (this is not a job)
 
 JOB number: name
 ONLY THIS           the one thing to make, and nothing else
-WHAT IT IS FOR      one or two sentences
+THE WISH            what the streamer wants, in one sentence
 WHAT YOU NEED       everything is in the job itself or in the files named here
-WHAT TO DO          the work, in short steps
+WHAT TO DO          the work, in steps
 WHAT YOU HAND OVER  the exact file names
-DONE WHEN           a short list that can be checked with yes or no
+DONE WHEN           a list that can be checked with yes or no
 NOT PART OF IT      what to leave alone
 
-If a job doesn't fit in one answer of yours, cut it into parts yourself and hand over the finished file.
+Bigger jobs, with Java, also have:
+FILES YOU MAY CHANGE    in the game's source. New code goes in new files wherever possible
+HOW TO TEST IT          the cases to try, with invented viewers
+PROOF                   what we want to see in the pull request
+
+The streamer's wishes come to the streamer's side in one sentence. We turn them into a job like this. You never have to ask them what they meant.

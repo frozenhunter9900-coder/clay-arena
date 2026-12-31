@@ -1,5 +1,7 @@
 JOB 3: BROKEN SHOP DATA
 
+LATER: don't start this now. The Minecraft shop hall (job 7) comes first. JOBS.txt says when this one opens.
+
 ONLY THIS, NOTHING ELSE: one file with 20 test cases. It is test data, not a shop. The hard rules in START-HERE.txt apply.
 
 WHAT IT IS FOR

@@ -1,5 +1,7 @@
 JOB 1: SHOP SCREEN
 
+LATER: don't start this now. The Minecraft shop hall (job 7) comes first. JOBS.txt says when this one opens.
+
 ONLY THIS, NOTHING ELSE: one overlay file that shows the list from shop.json. No website, no selling, no payment. The hard rules in START-HERE.txt apply.
 
 !!! THIS IS NOT A WEBSITE !!!
@@ -19,7 +21,7 @@ from-us/example/                  our own simple version, to play with. Change i
 
 WHAT TO DO
 1. Answer the questions in from-you/MY-LIMITS.txt.
-2. Write the shop screen. You don't need an OK before you start.
+2. Write the shop screen. You don't need an OK once JOBS.txt says "open".
 3. If something was unclear, write what you assumed in from-you/QUESTIONS.txt.
 
 WHAT YOU HAND OVER
