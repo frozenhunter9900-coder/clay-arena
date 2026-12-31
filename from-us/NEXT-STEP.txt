@@ -1,17 +1,1 @@
-NEXT STEP
-
-Step number: 1, the chat shop's screen
-Task: from-us/tasks/1-SHOP-PROMPT.txt
-It replaces every earlier prompt about Toyworld, rooms or a shop.
-
-Do this now:
-1. Read from-us/ANSWERS.txt. It answers your first talkback.
-2. Read the whole task.
-3. Put MY LIMITS (part A of the task) in from-you/MY-LIMITS.txt.
-4. Put new questions about shop.html, or "No questions", in from-you/QUESTIONS.txt. Below them, in five sentences, how the screen will look.
-5. If no question blocks you, start with the page right away. You don't need another OK.
-
-If you want a start, play with our simple page in from-us/example/. You may change it, replace it or ignore it.
-
-What you hand over: from-you/code/shop.html, the whole file.
-Your notes go in from-you/code/NOTES.txt, not behind the code.
+This file has moved. Please read JOBS.txt, then from-us/jobs/01-shop-screen.txt.
