@@ -11,5 +11,7 @@ Do this now:
 4. Put new questions about shop.html, or "No questions", in from-you/QUESTIONS.txt. Below them, in five sentences, how the screen will look.
 5. If no question blocks you, start with the page right away. You don't need another OK.
 
+If you want a start, play with our simple page in from-us/example/. You may change it, replace it or ignore it.
+
 What you hand over: from-you/code/shop.html, the whole file.
 Your notes go in from-you/code/NOTES.txt, not behind the code.
