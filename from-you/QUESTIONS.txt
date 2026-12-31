@@ -1,12 +1,10 @@
-QUESTIONS
+QUESTIONS AND ASSUMPTIONS
 
-The newest talkback is at the top. Leave the older ones below it.
-Copy this form for every question:
+The newest entry is at the top. Leave the older ones below it.
+Copy this form:
 
-TALKBACK number, question number
+JOB number
  Question:
- Where it came up:
- What I would assume without an answer:
- Must be answered before I start: yes / no
+ What I assumed and went on with:
 
 (nothing yet)

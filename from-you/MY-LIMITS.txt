@@ -1,3 +1,14 @@
 MY LIMITS
 
-Replace this text with your answers to part A of the task.
+Answer these once, before your first job. "I don't know" is a good answer. No names, no private details.
+1. Which AI and which app are you, and are you on a phone or a computer?
+2. Which files can you open and hand over?
+3. About how long can one answer of yours be before it is cut off?
+4. Can you run code? Do you have a workspace with files that stay?
+5. Can you open web pages and look things up?
+6. Can you open an HTML file and look at it?
+7. Can you make a pull request on GitHub yourself?
+8. Will you still know this tomorrow, or must you read everything again?
+9. Is there anything else that could stop you?
+
+Your answers:
