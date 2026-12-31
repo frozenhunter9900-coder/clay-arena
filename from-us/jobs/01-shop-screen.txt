@@ -1,5 +1,7 @@
 JOB 1: SHOP SCREEN
 
+ONLY THIS, NOTHING ELSE: one overlay file that shows the list from shop.json. No website, no selling, no payment. The hard rules in START-HERE.txt apply.
+
 !!! THIS IS NOT A WEBSITE !!!
 The shop screen is a picture inside the live stream. The streaming program shows it as an overlay, like a scoreboard.
 - Nobody visits it. It has no link, no hosting, no domain, no login, no account, no button, no cart and no checkout.

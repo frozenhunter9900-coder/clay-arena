@@ -1,5 +1,7 @@
 JOB 6: FONTS
 
+ONLY THIS, NOTHING ELSE: one text file with 10 fonts. The hard rules in START-HERE.txt apply.
+
 WHAT IT IS FOR
 We look for lettering that is easy to read on a phone and that we may use on a stream.
 

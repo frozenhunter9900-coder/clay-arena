@@ -1,5 +1,7 @@
 JOB 2: AWKWARD TEST NAMES
 
+ONLY THIS, NOTHING ELSE: one file with 150 invented names. The hard rules in START-HERE.txt apply.
+
 WHAT IT IS FOR
 Viewers' names appear on the stream, and some of them break a layout. With this list we test whether ours holds.
 

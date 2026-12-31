@@ -1,5 +1,7 @@
 JOB 3: BROKEN SHOP DATA
 
+ONLY THIS, NOTHING ELSE: one file with 20 test cases. It is test data, not a shop. The hard rules in START-HERE.txt apply.
+
 WHAT IT IS FOR
 The shop screen from job 1 gets its data from shop.json. With these cases we test what it does when the data is odd or wrong.
 

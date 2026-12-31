@@ -1,5 +1,7 @@
 JOB 5: ITEM ICONS
 
+ONLY THIS, NOTHING ELSE: one file with 12 icons. The hard rules in START-HERE.txt apply.
+
 WHAT IT IS FOR
 Small pictures beside the things in lists such as the shop's.
 

@@ -1,5 +1,7 @@
 JOB 4: BREAK SCREENS
 
+ONLY THIS, NOTHING ELSE: one overlay file with three pictures. No website. The hard rules in START-HERE.txt apply.
+
 WHAT IT IS FOR
 Stream overlays, not a website: full pictures that the streaming program shows when nothing is going on: before the start, during a break, and at the end.
 
