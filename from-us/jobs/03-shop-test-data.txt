@@ -1,0 +1,31 @@
+JOB 3: BROKEN SHOP DATA
+
+WHAT IT IS FOR
+The shop screen from job 1 gets its data from shop.json. With these cases we test what it does when the data is odd or wrong.
+
+WHAT YOU NEED
+from-us/tasks/1-SHOP-PROMPT.txt   the part "STEP 1: WHAT YOU WRITE" explains shop.json
+from-us/example/shop.json         a correct one
+
+WHAT TO DO
+Write exactly 20 cases:
+  5 normal ones     for example a full shop, an empty shop, a closed shop, 200 items, many news lines
+  5 odd ones        allowed but unusual: very long names, HTML in a name, price 0, a very large price, news from "discord"
+  5 with gaps       a field or a whole list is missing, or is null
+  5 wrong ones      text where a number belongs, a list where text belongs, unknown extra fields, the same number twice, negative numbers
+
+WHAT YOU HAND OVER
+from-you/code/shop-tests.json, in this form:
+[
+  {"case": 1, "kind": "normal", "title": "Closed shop", "expect": "The page shows: The shop is closed right now", "data": {"open": false, "items": [], "packs": [], "news": []}}
+]
+"kind" is normal, odd, gap or wrong. "data" is what would stand in shop.json. "expect" is one sentence: what the page should show. If the task doesn't say it, begin the sentence with "My suggestion:".
+
+DONE WHEN
+- The file is correct JSON with exactly 20 cases, numbered 1 to 20, 5 of each kind.
+- Every case tests something different, and every one has its sentence.
+- In the normal and odd cases, "data" has all the fields of the example.
+- All names are invented.
+
+NOT PART OF IT
+Changing the shop page. If you find a mistake in it, write it in from-you/QUESTIONS.txt.

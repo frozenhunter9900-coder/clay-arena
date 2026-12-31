@@ -1,0 +1,26 @@
+JOB 4: BREAK SCREENS
+
+WHAT IT IS FOR
+Full pictures for the stream when nothing is going on: before the start, during a break, and at the end.
+
+WHAT YOU NEED
+from-us/example/shop.html   for the look: orange, purple and dark blue, like a small toy shop
+
+WHAT TO DO
+Make one web page with three screens:
+  break.html?screen=start   "Starting soon"
+  break.html?screen=back    "Back in a moment"
+  break.html?screen=end     "Thanks for watching"
+Without ?screen it shows "Back in a moment". Each has the title CLAY ARENA and its sentence, large. Slow, calm movement in the background is welcome, for example small clay figures made of simple shapes.
+
+WHAT YOU HAND OVER
+from-you/code/break.html    one file with everything in it
+
+DONE WHEN
+- All three addresses show the right sentence, and no other text except the title.
+- It fits 1920 x 1080 and 1080 x 1920. No text is smaller than 48 pixels.
+- Nothing flashes, there is no sound, and it loads nothing from the internet.
+- It can run for hours: it doesn't keep adding elements or timers.
+
+NOT PART OF IT
+A countdown, times, dates, links, or names of people.

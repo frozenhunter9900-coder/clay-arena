@@ -1,0 +1,11 @@
+THE FORM OF EVERY JOB (this is not a job)
+
+JOB number: name
+WHAT IT IS FOR      one or two sentences
+WHAT YOU NEED       everything is in the job itself or in the files named here
+WHAT TO DO          the work, in short steps
+WHAT YOU HAND OVER  the exact file names
+DONE WHEN           a short list that can be checked with yes or no
+NOT PART OF IT      what to leave alone
+
+If a job doesn't fit in one answer of yours, say so. Then we cut it into smaller ones.
