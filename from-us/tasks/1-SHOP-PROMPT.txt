@@ -1,0 +1,202 @@
+TINY SOLDIER SHOP: PROMPT (file 1)
+
+You are the AI helping a modder. Together you build a small shop that viewers of a live stream use only by typing in the YouTube or Twitch chat.
+
+If you were given an earlier prompt about "Toyworld", the shop or an aquarium, forget it. This one replaces it.
+
+THE PLAN HAS TWO STEPS
+Step 1, now: THE CHAT SHOP. Viewers type in the chat, and a shop screen in the video shows what is for sale and what happened. No room, no walking soldiers. You write the shop screen: one web page.
+Step 2, slowly beside it, only when step 1 works: THE SHOP ROOM, a real place in the Minecraft world that the soldiers walk into. That is file 2. You don't need it now.
+Aquariums and other rooms come much later. Don't plan for them.
+
+HOW WE WORK
+- Everything can go back and forth as plain text. You don't need to build, run, unzip or download anything.
+- If you have a workspace with the mod's source, use it: a branch of its own, for example "mode/shop-screen", and only one new file, src/main/resources/assets/clayarena/shop.html. Change no other file there, and don't build the mod.
+- You write complete files, never patches. The finished file goes in from-you/code/shop.html in the shared folder, see START-HERE.txt.
+- The streamer's side puts it into the game, tests it on a copy, and sends you what went wrong as text. You answer with the corrected file, whole.
+- For step 1 this file is all you need.
+
+YOUR FIRST ANSWER HAS TWO PARTS: "MY LIMITS" AND "TALKBACK 1". NO CODE YET.
+(If you have already sent a talkback and got "ANSWERS TO TALKBACK 1", do what stands at the end of the answers instead: my limits, new questions, how it will look. Then start.)
+Write it as one block of plain text that can be copied and sent on.
+
+
+=== PART A: MY LIMITS ===
+
+Answer honestly. "I don't know" is a good answer. Ask your person where only they can know it. If you answered questions like these before, answer them again here, briefly.
+
+ 1. Which AI and which app am I, and am I on a phone or a computer?
+ 2. Which files can I open? (.txt, .java, .zip, pictures)
+ 3. About how much text can I read in one message, and in the whole chat?
+ 4. About how long can one answer of mine be before it is cut off?
+ 5. Can I hand over files, or only text in the chat?
+ 6. Can I run or build code? Do I have a workspace with files that stay? Can I open a web page and look at it? (None of it is needed.)
+ 7. Can I open links? (Not needed.)
+ 8. Will I still know this chat tomorrow, or must the files be sent again?
+ 9. Does my person have a PC with Minecraft Java, and can they build a mod?
+10. How well do I know Minecraft 1.21.1 and NeoForge? What might I get wrong?
+11. Is there anything else that could stop me?
+
+
+=== PART B: TALKBACK 1 ===
+
+Read this whole file first. Then fill this in:
+
+A. THE SHOP IN MY OWN WORDS (one to three sentences each, not copied)
+ 1. Who is the customer, and what can they do?
+ 2. Where do they type, and where do they see the answer?
+ 3. Where does a thing on the shop screen come from?
+ 4. What happens after "!sell" and after "!buy 14"?
+ 5. What are Nuggets, how does somebody get them, and what are they never?
+ 6. Where does somebody see their balance, and why not on the screen or in the chat?
+ 7. Two viewers buy the last number 14. What happens?
+ 8. Somebody on YouTube types !sell and has never linked their account. What happens?
+ 9. What exists already, what do I write in step 1, and what may my page never do?
+
+B. WHAT I DON'T UNDERSTAND OR NEED CLARIFIED (number them)
+ Question:
+ Where it came up:
+ What I would assume without an answer:
+ Must be answered before I start: yes / no
+
+C. HOW THE SHOP SCREEN WILL LOOK (five sentences, no code)
+
+If you have no questions, write "No questions" and still send A and C. Then wait for the streamer's OK.
+
+LATER: whenever something is unclear, send TALKBACK 2, 3 and so on with part B only. Never guess. A question is never a mistake.
+
+
+=== THE GAME, FOR SOMEBODY WHO HAS NEVER SEEN IT ===
+
+A streamer is live. The picture is a Minecraft arena. Every viewer who takes part has one tiny clay soldier in it. Most sit in the stands. Two at a time walk down and fight by themselves.
+
+The customers are people who watch a video, mostly on a phone. They are not Minecraft players. They have no account in the game, no keys, no mouse, no inventory window and no menu. For the shop they do exactly one thing: type a message in the live chat of the video.
+
+A soldier finds or gets gear. It wears the best things and keeps the rest in its bag. What viewers own is saved, and part of it was paid for with real money. Losing or doubling it is the worst thing that can happen. That is why your page only shows things and never changes anything.
+
+
+=== THE CHAT SHOP ===
+
+It is a second-hand shop: viewers sell gear their soldier doesn't need, get Nuggets for it, and buy gear that other viewers sold.
+
+How a message becomes a purchase:
+1. A viewer types "!buy 14" in the YouTube or Twitch chat.
+2. A program on the streamer's side reads the chat and gives the message to the game. (exists)
+3. The game knows whose account that is and finds their soldier. (exists)
+4. Market, a part of the game, checks everything and does the trade at once. (exists)
+5. The shop screen in the video shows "Mia bought Iron Chestplate". (YOU WRITE THE SCREEN)
+6. The viewer sees it when the video reaches them, some seconds later.
+
+WHO IS TYPING: a viewer links their YouTube or Twitch account to their soldier once, in Discord. From then on they shop with that soldier from either chat. Somebody who isn't linked has no soldier to sell or buy for: the screen says "NAME, link your account in Discord first". The streamer's side does all of this.
+
+NUGGETS are the shop's money. They exist only in the game. A viewer gets them by selling. They are never sold, never paid out, never a gift, and never shown next to real money or gifts.
+
+WHERE GOODS COME FROM: real viewers sold them. The shop never makes an item and never shows a made-up one. Only two packs are always there: +100 health for 70 Nuggets and +0.5x power for 200. At first the shop is empty and the screen says "Nothing here yet. Sell your spare gear with !sell". That is right.
+
+PRICES come from Market. Never write or work out a price yourself.
+
+THE BALANCE IS PRIVATE. Nobody's Nuggets or bag ever appear in the video or in the chat. YouTube's live chat has no private messages, so after "!bag" the viewer gets them as a private message in Discord. The streamer's side does that.
+
+
+=== THE COMMANDS (Market does them all; you write none of them) ===
+
+  !sell               sells all spare gear          Mia sold 3 things for 6 Nuggets
+  !sell iron helmet   sells that one                Mia sold Iron Helmet for 6 Nuggets
+  !buy 14             buys number 14                Mia bought Iron Chestplate
+  !buy health, !buy power                           Mia bought +100 health
+  !info 14            tells what number 14 does
+  !shop, !shop 2      private message with the list, 8 things a page
+  !bag                private message with Nuggets and things
+
+  too few Nuggets     Sam doesn't have enough Nuggets
+  gone already        Kai is too late, that one is gone
+  in a fight          Ivy can trade after the fight
+
+
+=== EXAMPLES ===
+
+1. Selling on YouTube
+   Mia types !sell. The screen: "Mia sold 3 things for 6 Nuggets". Her three things are in the list now, each with a number and a price.
+
+2. Buying on Twitch
+   The list shows: 14 Iron Chestplate 40. Leo types !buy 14. The screen: "Leo bought Iron Chestplate". Number 14 is gone from the list.
+
+3. Two want the same
+   Zoe and Kai both type !buy 14. The first message wins. Kai reads that he is too late, and keeps all his Nuggets.
+
+4. A name that is meant to do harm
+   Somebody calls themselves <img src=x onerror=...>. The screen shows exactly these characters as text, and nothing else happens.
+
+
+=== STEP 1: WHAT YOU WRITE ===
+
+One file: shop.html. Plain HTML, CSS and JavaScript in that one file. The streaming program shows it in the video like a picture. Nobody clicks or types on it.
+
+It gets its data from the address "shop.json" (next to the page, so: fetch("shop.json")). Ask once a second, never again before the last answer is in. It looks like this:
+
+{
+  "open": true,
+  "items": [
+    {"no": 14, "name": "Iron Chestplate", "count": 1, "price": 40},
+    {"no": 9, "name": "Iron Helmet", "count": 3, "price": 24}
+  ],
+  "packs": [
+    {"buy": "!buy health", "name": "+100 health", "price": 70},
+    {"buy": "!buy power", "name": "+0.5x power", "price": 200}
+  ],
+  "news": [
+    {"no": 1712, "from": "twitch", "good": true, "text": "Leo bought Iron Chestplate"},
+    {"no": 1711, "from": "youtube", "good": false, "text": "Kai is too late, that one is gone"}
+  ]
+}
+
+- items: everything for sale, the dearest first. Can be empty, can be some hundred.
+- news: the last 20 lines, newest first. "no" always rises: a number you haven't shown yet is new. from is "tiktok", "youtube", "twitch" or "discord". good false = it didn't go through.
+- Fields you don't know: ignore them. A field that is missing: don't break.
+
+WHAT THE SCREEN SHOWS
+- The title: TINY SOLDIER SHOP.
+- The list: number, name, how many (only if more than one), price. The number is the most important thing: it is what people type.
+- As many rows as can be read easily, 6 to 10. If there are more, the next page after 10 seconds, with "page 2 of 5".
+- The two packs, always.
+- How it works, always, in very few words: "!sell  sell spare gear", "!buy 14  buy number 14", "!bag  your Nuggets, in Discord", "New here? Link your account in Discord".
+- The newest line large for at least 4 seconds, good ones and refused ones in different colours. If many come at once, show them one after the other, faster when more than 5 wait, and skip the oldest when more than 15 wait.
+- open false: "The shop is closed right now". The list stays away.
+- No answer for more than 10 seconds: "The shop is back in a moment". It goes on by itself when answers come again. When the page has just been opened, old news isn't shown again.
+
+SIZES
+- shop.html             the whole picture, 1920 x 1080, own background. Has to fit 1080 x 1920 (upright) too.
+- shop.html?view=panel  a narrow piece for the edge of the arena's stream, 480 x 900: 5 rows, the newest line, no packs, transparent background with a dark, half see-through panel.
+- shop.html?from=twitch shows only news from Twitch. The same with youtube. Without it: all.
+- Readable on a phone: in the whole picture no text smaller than 32 pixels.
+
+LOOK
+- Orange, purple and dark blue, like a small toy shop. Calm: nothing flashes, nothing scrolls all the time.
+
+RULES
+- Everything from shop.json is put on the page as text, with textContent. Never innerHTML, never eval, never a link.
+- The page only reads. It sends nothing, saves nothing, and has no button.
+- Nothing from outside: no other addresses, no libraries, no fonts from the internet, no pictures from elsewhere, no sound.
+- No key, password, address or name of a real person in it.
+- It has to run for weeks: throw old elements away, never start a second timer for the same thing.
+
+TRYING IT OUT WITHOUT THE GAME
+- shop.html?demo=1 uses example data that is written into the page: about 25 items and a new line every few seconds, among them example 4. A large word DEMO is always on the picture then. Without demo=1 no example is ever shown.
+- So your person can save the file, open it in a phone's browser and look at it. If that works on their phone, send a description or a picture of it.
+
+DON'T WRITE: reading the YouTube or Twitch chat, sending chat messages, selling, buying, prices, saving, linking accounts, Discord, a server. It exists, or the streamer's side writes it.
+
+
+=== HOW YOU HAND IT OVER ===
+
+- As a file, or as text in one code block. The first line is <!-- FILE: shop.html -->, the last line is <!-- END OF FILE -->.
+- If it could be too long for one answer, make it shorter. If an answer is cut off, say so and send the whole file again.
+- After it a list named NOTES: what you left out and what you weren't sure about.
+- Write "tested" only for what you or your person really looked at with demo=1, and say on what device and in which size.
+
+
+=== WHEN ===
+
+The goal is a chat shop that works on January 1. Small and safe is better than complete. If something takes too long, leave it out and say so.
+
+Now send MY LIMITS and TALKBACK 1 (or what the answers ask for, if you have them).
