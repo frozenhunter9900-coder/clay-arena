@@ -1,0 +1,49 @@
+{
+  "open": true,
+  "items": [
+    {
+      "no": 14,
+      "name": "Iron Chestplate",
+      "count": 1,
+      "price": 40
+    },
+    {
+      "no": 9,
+      "name": "Iron Helmet",
+      "count": 3,
+      "price": 24
+    },
+    {
+      "no": 17,
+      "name": "Leather Boots",
+      "count": 1,
+      "price": 4
+    }
+  ],
+  "packs": [
+    {
+      "buy": "!buy health",
+      "name": "+100 health",
+      "price": 70
+    },
+    {
+      "buy": "!buy power",
+      "name": "+0.5x power",
+      "price": 200
+    }
+  ],
+  "news": [
+    {
+      "no": 1712,
+      "from": "twitch",
+      "good": true,
+      "text": "Leo bought Iron Chestplate"
+    },
+    {
+      "no": 1711,
+      "from": "youtube",
+      "good": false,
+      "text": "Kai is too late, that one is gone"
+    }
+  ]
+}
